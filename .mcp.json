@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "torre": {
+      "type": "http",
+      "url": "http://127.0.0.1:3471/mcp",
+      "headersHelper": "TORRE_TOKEN_FILE=\"$HOME/.config/torre/tokens/pocketbase-mcp\" \"$HOME/.local/bin/torre\" mcp-headers"
+    }
+  }
+}
